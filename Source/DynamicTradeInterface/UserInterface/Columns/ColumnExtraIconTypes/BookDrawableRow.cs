@@ -18,13 +18,10 @@ namespace DynamicTradeInterface.UserInterface.Columns.ColumnExtraIconTypes
 	{
 		static AccessTools.FieldRef<ReadingOutcomeDoerGainResearch, Dictionary<ResearchProjectDef, float>> researchValues = AccessTools.FieldRefAccess<ReadingOutcomeDoerGainResearch, Dictionary<ResearchProjectDef, float>>("values");
 
-
-
 		public static IEnumerable<(Texture, string?, Color?)> GetIcons(Tradeable tradeable)
 		{
-			if (tradeable.AnyThing is Book book)
+			if (tradeable.AnyThing is Book book && book.BookComp.Doers != null)
 			{
-
 				List<BookOutcomeDoer> doers = book.BookComp.Doers.ToList();
 				StringBuilder tooltipBuilder = new StringBuilder();
 
@@ -75,7 +72,7 @@ namespace DynamicTradeInterface.UserInterface.Columns.ColumnExtraIconTypes
 
 		public static string GetSearchString(Tradeable tradeable)
 		{
-			if (tradeable.AnyThing is Book book)
+			if (tradeable.AnyThing is Book book && book.BookComp.Doers != null)
 			{
 				// Check book for research projects
 				string searchString = string.Empty;
