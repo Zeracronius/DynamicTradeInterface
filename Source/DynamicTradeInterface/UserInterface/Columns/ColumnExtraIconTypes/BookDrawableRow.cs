@@ -20,15 +20,14 @@ namespace DynamicTradeInterface.UserInterface.Columns.ColumnExtraIconTypes
 
 		public static IEnumerable<(Texture, string?, Color?)> GetIcons(Tradeable tradeable)
 		{
-			if (tradeable.AnyThing is Book book && book.BookComp.Doers != null)
+			if (tradeable.AnyThing is Book book)
 			{
-				List<BookOutcomeDoer> doers = book.BookComp.Doers.ToList();
 				StringBuilder tooltipBuilder = new StringBuilder();
 
 				// Check book for research projects
 				int researchCount = 0;
 				int finishedResearchCount = 0;
-				foreach (var researchDoer in doers.OfType<ReadingOutcomeDoerGainResearch>())
+				foreach (var researchDoer in book.BookComp.GetDoers<ReadingOutcomeDoerGainResearch>())
 				{
 					List<ResearchProjectDef> projects = researchValues(researchDoer).Keys.ToList();
 					foreach (ResearchProjectDef project in projects)
@@ -72,12 +71,11 @@ namespace DynamicTradeInterface.UserInterface.Columns.ColumnExtraIconTypes
 
 		public static string GetSearchString(Tradeable tradeable)
 		{
-			if (tradeable.AnyThing is Book book && book.BookComp.Doers != null)
+			if (tradeable.AnyThing is Book book)
 			{
 				// Check book for research projects
 				string searchString = string.Empty;
-				List<BookOutcomeDoer> doers = book.BookComp.Doers.ToList();
-				foreach (var researchDoer in doers.OfType<ReadingOutcomeDoerGainResearch>())
+				foreach (var researchDoer in book.BookComp.GetDoers<ReadingOutcomeDoerGainResearch>())
 				{
 					List<ResearchProjectDef> projects = researchValues(researchDoer).Keys.ToList();
 					foreach (ResearchProjectDef project in projects)
