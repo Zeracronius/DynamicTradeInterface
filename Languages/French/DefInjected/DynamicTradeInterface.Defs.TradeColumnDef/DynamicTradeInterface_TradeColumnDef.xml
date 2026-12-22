@@ -16,8 +16,9 @@
   <colTradeCounterDef.label>échange</colTradeCounterDef.label>
   <colTradeCounterDef.description>Case numérique où la quantité actuellement achetée ou vendue est affichée et peut être saisie manuellement.</colTradeCounterDef.description>
   <colTradeButtonsDef.label>boutons</colTradeButtonsDef.label>
-  <colTradeButtonsDef.description>Boutons utilisés pour augmenter ou diminuer la quantité achetée ou vendue.\nCliquer sur les boutons à double flèche augmentera au maximum abordable par l'une ou l'autre des parties au premier clic, puis à la quantité maximale si cliqué à nouveau. Maintenez Maj pour passer.</colTradeButtonsDef.description>
-  <colDurabilityDef.label>d</colDurabilityDef.label>
+  <colTradeButtonsDef.description>Boutons qui augmentent ou diminuent la quantité achetée ou vendue.\nUn premier clic sur les doubles flèches porte la quantité au maximum abordable par l'une ou l'autre partie, un second clic à la quantité maximale. Maintenez Maj pour passer directement au maximum.</colTradeButtonsDef.description>
+  <colDurabilityDef.label>PV</colDurabilityDef.label>
+  <colDurabilityDef.tooltip>Points de vie</colDurabilityDef.tooltip>
   <colDurabilityDef.description>Affiche les points de vie restants (le cas échéant) en pourcentage.</colDurabilityDef.description>
   <colPricePerWeightDef.label>/kg</colPricePerWeightDef.label>
   <colPricePerWeightDef.description>Affiche le prix divisé par la masse.</colPricePerWeightDef.description>
