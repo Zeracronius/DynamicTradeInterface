@@ -89,5 +89,7 @@
 	<DynamicTradeWindowColumnContextSortByDescending>Trier par ordre décroissant</DynamicTradeWindowColumnContextSortByDescending>
 	<DynamicTradeWindowColumnContextClearSorting>Effacer le tri</DynamicTradeWindowColumnContextClearSorting>
 	<DynamicTradeWindowColumnContextHideColumn>Masquer la colonne</DynamicTradeWindowColumnContextHideColumn>
-	<DynamicTradeWindowColumnContextShowHiddenColumns>Afficher les colonnes masquées :</DynamicTradeWindowColumnContextShowHiddenColumns>
+	<DynamicTradeWindowColumnContextShowHiddenColumns>Afficher les colonnes masquées :</DynamicTradeWindowColumnContextShowHiddenColumns>
+	<ConfigurationWindowMirrorColumns>Colonnes en miroir</ConfigurationWindowMirrorColumns>
+	<ConfigurationWindowMirrorColumnsTooltip>Si cette option est activée, les colonnes du marchand sont affichées en miroir.</ConfigurationWindowMirrorColumnsTooltip>
 </LanguageData>
